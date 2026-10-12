@@ -17,7 +17,7 @@ const en = {
   focus: [
     {
       title: "Frontend Engineering",
-      body: "High-performance interfaces built for data-heavy products.",
+      body: "Data-heavy interfaces, including the NafasLand store management and order analytics panel.",
     },
     {
       title: "Backend & APIs",
@@ -208,7 +208,7 @@ const fa: typeof en = {
   focus: [
     {
       title: "مهندسی فرانت‌اند",
-      body: "رابط‌های پرسرعت که برای محصولات داده‌محور ساخته می‌شوند.",
+      body: "رابط‌های داده‌محور؛ از جمله پنل مدیریت فروشگاه و تحلیل سفارش‌های نفس‌لند.",
     },
     {
       title: "بک‌اند و API",

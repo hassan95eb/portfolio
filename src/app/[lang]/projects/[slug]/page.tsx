@@ -39,7 +39,9 @@ export async function generateMetadata({
   const title = project.seo?.title ?? project.title;
   const description = project.seo?.description ?? project.summary;
   const url = `/${lang}/projects/${slug}`;
-  const ogImage = `/projects/${slug}/og-${lang}.png`;
+  const ogImage = slug === "nafasland-admin"
+    ? project.media!.thumbnail.src
+    : `/projects/${slug}/og-${lang}.png`;
 
   return {
     title,
@@ -59,7 +61,7 @@ export async function generateMetadata({
       description,
       locale: lang === "fa" ? "fa_IR" : "en_US",
       images: project.media?.thumbnail
-        ? [{ url: ogImage, width: 1200, height: 630, alt: project.media.thumbnail.alt }]
+        ? [{ url: ogImage, width: slug === "nafasland-admin" ? project.media.thumbnail.width : 1200, height: slug === "nafasland-admin" ? project.media.thumbnail.height : 630, alt: project.media.thumbnail.alt }]
         : undefined,
     },
     twitter: {
@@ -241,7 +243,7 @@ export default async function Page({
                 </div>
 
                 {features && features.length > 0 ? (
-                  <div>
+                  <div id={slug === "nafasland-admin" ? "order-analytics" : undefined}>
                     <Eyebrow>{detail.keyFeatures}</Eyebrow>
                     <ol className="mt-5 grid gap-4 sm:grid-cols-2">
                       {features.map((feature, i) => (

@@ -1,3 +1,4 @@
+import { nafaslandAdmin } from "@/content/projects/nafasland-admin";
 import type { BlogPost, CmsData } from "./types";
 import type { Lang } from "@/lib/i18n/config";
 import { aiCodingTools2026En } from "@/content/blog/ai-coding-tools-2026.en";
@@ -66,6 +67,7 @@ const deadCodeArticleFa: BlogPost = {
 
 const en: CmsData = {
   projects: [
+    nafaslandAdmin("en"),
     {
       slug: "seo-lens",
       title: "SEO Lens",
@@ -419,6 +421,7 @@ const en: CmsData = {
 
 const fa: CmsData = {
   projects: [
+    nafaslandAdmin("fa"),
     {
       slug: "seo-lens",
       title: "SEO Lens",

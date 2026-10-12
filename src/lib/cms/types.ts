@@ -71,9 +71,9 @@ export type ProjectCaseStudy = {
 export type ProjectStructuredData = {
   applicationCategory: string;
   operatingSystem: string;
-  softwareVersion: string;
-  downloadUrl: string;
-  license: string;
+  softwareVersion?: string;
+  downloadUrl?: string;
+  license?: string;
 };
 
 export type Project = {
