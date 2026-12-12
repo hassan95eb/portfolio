@@ -146,13 +146,14 @@ const en = {
     header: {
       eyebrow: "Testimonials / Recommendations",
       title: "What it's like to work with me.",
-      description: "Recommendations from teammates, managers, and clients. Real endorsements will be added as they come in.",
+      description: "Recommendations received on LinkedIn from people I have worked with.",
     },
-    fitNote: "Are we a good fit? A LinkedIn recommendation or client note can live here — the section is ready to receive it.",
+    fitNote: "Read each recommendation alongside its author’s LinkedIn profile.",
     section: {
       eyebrow: "Recommendations",
-      title: "Trusted by product teams and founders",
-      description: "Real recommendations will land here as they come in. The section is built to receive them.",
+      sourceLabel: "LinkedIn profile",
+      title: "What my colleagues say",
+      description: "Recommendations received on LinkedIn, reproduced with the original wording.",
     },
   },
   certifications: {
@@ -434,13 +435,14 @@ const fa: typeof en = {
     header: {
       eyebrow: "توصیه‌نامه‌ها",
       title: "همکاری با من چگونه است.",
-      description: "توصیه‌ها از هم‌تیمی‌ها، مدیران و مشتریان. تأییدیه‌های واقعی به‌مرور اضافه خواهند شد.",
+      description: "توصیه‌نامه‌های دریافت‌شده در لینکدین از افرادی که با آن‌ها همکاری داشته‌ام.",
     },
-    fitNote: "آیا برای همکاری هم‌خوان هستیم؟ یک توصیه‌ی LinkedIn یا یادداشت مشتری می‌تواند اینجا قرار بگیرد — این بخش آماده‌ی دریافت آن است.",
+    fitNote: "برای آشنایی با نویسندهٔ هر توصیه‌نامه، پروفایل لینکدین او را ببینید.",
     section: {
       eyebrow: "توصیه‌ها",
-      title: "مورد اعتماد تیم‌های محصول و بنیان‌گذاران",
-      description: "توصیه‌های واقعی به‌محض دریافت اینجا قرار می‌گیرند. این بخش برای پذیرش آن‌ها ساخته شده است.",
+      sourceLabel: "پروفایل لینکدین",
+      title: "همکارانم چه می‌گویند",
+      description: "ترجمهٔ فارسی توصیه‌نامه‌های دریافت‌شده در لینکدین؛ متن اصلی در نسخهٔ انگلیسی سایت آمده است.",
     },
   },
   certifications: {

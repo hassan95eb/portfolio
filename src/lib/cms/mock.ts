@@ -367,27 +367,35 @@ const en: CmsData = {
     },
   ],
   testimonials: [
-    {
-      name: "Product Manager",
-      role: "SaaS Platform",
-      quote: "Hassan turns ambiguous product goals into precise, reliable interfaces. He thinks about the whole system, not just the screen in front of him.",
-    },
-    {
-      name: "Backend Engineer",
-      role: "Engineering Team",
-      quote: "One of the few frontend engineers who genuinely understands the data layer. Our APIs and his UI always met cleanly in the middle.",
-    },
-    {
-      name: "Founder / Client",
-      role: "Early-stage Startup",
-      quote: "He owned the frontend end to end and made calls a founder can trust. The product felt senior from day one.",
-    },
-    {
-      name: "Engineering Teammate",
-      role: "Frontend Guild",
-      quote: "Sharp, calm, and precise. Hassan raised the bar on architecture and performance for the whole team.",
-    },
-  ],
+  {
+    "name": "M.Saleh Mohammad Khani",
+    "role": "Senior Web Developer & Technical Growth Strategist | Driving Business Growth through Integrated Digital Marketing, SEO & Web Solutions",
+    "quote": "I had the chance to work with Hassan at Hooshex, where he served as CTO while I contributed as an AI & Full-Stack Product Developer. As someone who thinks a lot about the intersection of engineering, product, and business growth, I can say Hassan is exactly the kind of technical leader who gets that intersection right.\n\nHassan doesn't just lead from a technical standpoint — he leads with a clear sense of where the product and the business need to go, and he translates that into technical direction the whole team can execute on. Working under his leadership, I always had clarity on both the \"how\" and the \"why\" behind what we were building.\n\nWhat stood out most was his ability to move fast without losing sight of quality or long-term architecture. He set a high technical bar for the team, and he backed it up with real hands-on expertise, not just oversight. That combination — sharp technical judgment paired with genuine product and business sense — is rare, and it made Hooshex a stronger, more focused team to work on.\n\nI'd recommend Hassan to any organization looking for a technical leader who can scale both the product and the people around it.",
+    "profileUrl": "https://www.linkedin.com/in/mohamad-saleh-mohamad-khani/",
+    "publishedAt": "2026-07-08"
+  },
+  {
+    "name": "Nima Tara",
+    "role": "Data Science Student",
+    "quote": "I had the opportunity to work with Hasan at Portal.ir. We collaborated on various occasions and I was always impressed by his technical knowledge and professionalism. He consistently approached technical challenges with confidence and a solution-oriented mindset. Whenever an issue required his attention, he was thoughtful, reliable, and willing to help others understand the problem. It was clear that he had a strong technical foundation and genuinely cared about delivering quality work.",
+    "profileUrl": "https://www.linkedin.com/in/nima-tara/",
+    "publishedAt": "2026-07-06"
+  },
+  {
+    "name": "Erfan Yaghoblo",
+    "role": "Back-End Developer | DRF",
+    "quote": "I’ve worked with Hassan Amini for the past year and he’s a rock-solid React developer. Deep knowledge of modern React (hooks, suspense, server components), Next.js 14+, TypeScript, and performance optimization. Writes super clean and maintainable code, ships fast, and never leaves technical debt behind. Reliable, calm, and great to have on the team. Highly recommended.",
+    "profileUrl": "https://www.linkedin.com/in/erfan-yaghoblo/",
+    "publishedAt": "2025-11-22"
+  },
+  {
+    "name": "Ali Alinejad",
+    "role": "Frontend Developer",
+    "quote": "I’ve worked with Hassan Amini for the past year and he’s a strong, reliable front-end developer. He’s very comfortable with both Vue 3 (Composition API, Pinia, Nuxt) and React (including Next.js), writes clean and maintainable code, and delivers features fast without cutting corners. Always pleasant to work with and quick to help teammates. I’d happily work with Hassan again and can recommend him without hesitation.",
+    "profileUrl": "https://www.linkedin.com/in/ali-a-winford/",
+    "publishedAt": "2025-11-22"
+  }
+],
   certifications: [
     {
       title: "Building Web APIs with ASP.NET Core 8",
@@ -721,27 +729,35 @@ const fa: CmsData = {
     },
   ],
   testimonials: [
-    {
-      name: "مدیر محصول",
-      role: "پلتفرم SaaS",
-      quote: "حسن اهداف مبهم محصول را به رابط‌هایی دقیق و قابل‌اعتماد تبدیل می‌کند. او به کل سیستم فکر می‌کند، نه فقط صفحه‌ای که پیش رویش است.",
-    },
-    {
-      name: "مهندس بک‌اند",
-      role: "تیم مهندسی",
-      quote: "یکی از معدود مهندسان فرانت‌اند که واقعاً لایه‌ی داده را می‌فهمد. API‌های ما و UI او همیشه به‌درستی به هم می‌رسیدند.",
-    },
-    {
-      name: "بنیان‌گذار / مشتری",
-      role: "استارتاپ نوپا",
-      quote: "او فرانت‌اند را به‌صورت سرتاسری در اختیار گرفت و تصمیم‌هایی گرفت که یک بنیان‌گذار می‌تواند به آن‌ها اعتماد کند. محصول از روز اول حرفه‌ای به نظر می‌رسید.",
-    },
-    {
-      name: "هم‌تیمی مهندسی",
-      role: "صنف فرانت‌اند",
-      quote: "تیزبین، آرام و دقیق. حسن سطح معماری و عملکرد را برای کل تیم بالا برد.",
-    },
-  ],
+  {
+    "name": "محمدصالح محمدخانی",
+    "role": "توسعه‌دهندهٔ ارشد وب و استراتژیست رشد فنی",
+    "quote": "فرصت همکاری با حسن را در Hooshex داشتم؛ او مدیر ارشد فناوری بود و من به‌عنوان توسعه‌دهندهٔ محصول در حوزهٔ هوش مصنوعی و فول‌استک فعالیت می‌کردم. به‌عنوان کسی که به پیوند مهندسی، محصول و رشد کسب‌وکار زیاد فکر می‌کند، می‌توانم بگویم حسن دقیقاً از آن رهبران فنی است که این پیوند را به‌درستی درک می‌کنند.\n\nحسن فقط از جنبهٔ فنی رهبری نمی‌کند؛ او تصویر روشنی از مسیر محصول و کسب‌وکار دارد و آن را به جهت‌گیری فنی‌ای تبدیل می‌کند که تمام تیم می‌تواند اجرا کند. زیر نظر او، همیشه هم «چگونگی» و هم «چرایی» چیزی که می‌ساختیم برایم روشن بود.\n\nآنچه بیش از همه جلب توجه می‌کرد، توانایی او در حرکت سریع بدون غفلت از کیفیت یا معماری بلندمدت بود. او استاندارد فنی بالایی برای تیم تعیین می‌کرد و با تخصص عملی واقعی، نه صرفاً نظارت، پشت آن می‌ایستاد. این ترکیبِ قضاوت فنی دقیق و درک واقعی محصول و کسب‌وکار کمیاب است و Hooshex را به تیمی قوی‌تر و متمرکزتر برای همکاری تبدیل کرد.\n\nحسن را به هر سازمانی که به‌دنبال رهبری فنی برای رشد هم‌زمان محصول و افراد تیم است توصیه می‌کنم.",
+    "profileUrl": "https://www.linkedin.com/in/mohamad-saleh-mohamad-khani/",
+    "publishedAt": "2026-07-08"
+  },
+  {
+    "name": "نیما تارا",
+    "role": "دانشجوی علم داده",
+    "quote": "فرصت همکاری با حسن را در Portal.ir داشتم. در موقعیت‌های مختلف با هم همکاری کردیم و دانش فنی و حرفه‌ای‌بودن او همیشه برایم تحسین‌برانگیز بود. او همواره با اعتمادبه‌نفس و ذهنیتی راه‌حل‌محور به چالش‌های فنی نزدیک می‌شد. هر زمان مسئله‌ای به توجه او نیاز داشت، با دقت و قابل‌اعتماد عمل می‌کرد و آماده بود به دیگران در فهم مسئله کمک کند. روشن بود که پایهٔ فنی محکمی دارد و واقعاً به ارائهٔ کار باکیفیت اهمیت می‌دهد.",
+    "profileUrl": "https://www.linkedin.com/in/nima-tara/",
+    "publishedAt": "2026-07-06"
+  },
+  {
+    "name": "عرفان یعقوبلو",
+    "role": "توسعه‌دهندهٔ بک‌اند | DRF",
+    "quote": "در یک سال گذشته با حسن امینی کار کرده‌ام و او توسعه‌دهندهٔ React بسیار توانمند و قابل‌اعتمادی است. دانش عمیقی از React مدرن (هوک‌ها، Suspense و کامپوننت‌های سرور)، Next.js 14+، TypeScript و بهینه‌سازی عملکرد دارد. کدی بسیار تمیز و قابل‌نگه‌داری می‌نویسد، سریع تحویل می‌دهد و بدهی فنی بر جا نمی‌گذارد. قابل‌اعتماد، آرام و هم‌تیمی بسیار خوبی است. همکاری با او را قویاً توصیه می‌کنم.",
+    "profileUrl": "https://www.linkedin.com/in/erfan-yaghoblo/",
+    "publishedAt": "2025-11-22"
+  },
+  {
+    "name": "علی علی‌نژاد",
+    "role": "توسعه‌دهندهٔ فرانت‌اند",
+    "quote": "در یک سال گذشته با حسن امینی کار کرده‌ام و او توسعه‌دهندهٔ فرانت‌اندی قوی و قابل‌اعتماد است. با Vue 3 (Composition API، Pinia و Nuxt) و React (از جمله Next.js) کاملاً راحت است، کدی تمیز و قابل‌نگه‌داری می‌نویسد و قابلیت‌ها را سریع و بدون کم‌کاری تحویل می‌دهد. همکاری با او همیشه خوشایند است و سریع به هم‌تیمی‌هایش کمک می‌کند. با خوشحالی دوباره با حسن کار می‌کنم و بدون تردید او را توصیه می‌کنم.",
+    "profileUrl": "https://www.linkedin.com/in/ali-a-winford/",
+    "publishedAt": "2025-11-22"
+  }
+],
   certifications: [
     {
       title: "Building Web APIs with ASP.NET Core 8",

@@ -194,6 +194,8 @@ export type Achievement = {
 };
 
 export type Testimonial = {
+  profileUrl?: string;
+  publishedAt?: string;
   name: string;
   role: string;
   quote: string;

@@ -27,7 +27,7 @@ export function Testimonials({
             <Reveal key={item.name} delay={i * 0.06}>
               <figure className="flex h-full flex-col gap-5 rounded-xl border border-white/10 bg-white/[0.03] p-7">
                 <Quote size={26} className="text-accent" />
-                <blockquote className="flex-1 text-[#F3EAE0]/90">
+                <blockquote className="flex-1 whitespace-pre-line text-[#F3EAE0]/90">
                   “{item.quote}”
                 </blockquote>
                 <figcaption className="flex items-center gap-3 border-t border-white/10 pt-4">
@@ -45,6 +45,16 @@ export function Testimonials({
                       {item.name}
                     </span>
                     <span className="block text-xs text-[#BFAF9F]">{item.role}</span>
+                    {item.publishedAt && (
+                      <time dateTime={item.publishedAt} className="mt-1 block text-xs text-[#BFAF9F]" dir="ltr">
+                        {item.publishedAt}
+                      </time>
+                    )}
+                    {item.profileUrl && (
+                      <a href={item.profileUrl} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm text-[#F3EAE0] underline underline-offset-4 hover:text-accent">
+                        {copy.sourceLabel} · {item.name}
+                      </a>
+                    )}
                   </span>
                 </figcaption>
               </figure>
