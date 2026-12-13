@@ -59,7 +59,7 @@ export function SectionHeading({
     >
       {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
       <h2
-        className={`max-w-2xl text-[1.75rem] leading-[1.15] md:text-[2.6rem] ${
+        className={`w-full max-w-2xl text-center ${align === "center" ? "" : "md:text-start"} text-[1.75rem] leading-[1.15] md:text-[2.6rem] ${
           invert ? "text-[#FBF6EF]" : "text-text-main"
         }`}
         style={{ fontWeight: 600, lineHeight: "var(--heading-line-height, 1.15)", letterSpacing: "var(--heading-letter-spacing, -0.02em)" }}

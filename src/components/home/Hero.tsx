@@ -46,7 +46,7 @@ export function Hero({
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.05 }}
-            className="text-[2.1rem] leading-[1.05] text-text-main sm:text-[3.2rem] md:text-[3.8rem]"
+            className="text-center md:text-start text-[2.1rem] leading-[1.05] text-text-main sm:text-[3.2rem] md:text-[3.8rem]"
             style={{ fontWeight: 600, lineHeight: "var(--heading-line-height, 1.05)", letterSpacing: "var(--heading-letter-spacing, -0.03em)" }}
           >
             {hero.titleA}

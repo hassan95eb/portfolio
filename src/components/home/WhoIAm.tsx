@@ -148,7 +148,7 @@ export function WhoIAm({
             <Reveal>
               <Eyebrow>{copy.eyebrow}</Eyebrow>
               <h2
-                className="mt-6 max-w-lg text-[2rem] leading-[1.1] text-text-main sm:text-[2.45rem] md:text-[3.35rem]"
+                className="mx-auto mt-6 max-w-lg text-center md:mx-0 md:text-start text-[2rem] leading-[1.1] text-text-main sm:text-[2.45rem] md:text-[3.35rem]"
                 style={{
                   fontFamily: "var(--font-heading)",
                   fontWeight: 600,

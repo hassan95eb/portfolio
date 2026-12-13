@@ -106,14 +106,14 @@ export function FeaturedProjects({
             <div className="relative z-10 min-w-0 max-w-xl md:justify-self-start">
               <p
                 dir="ltr"
-                className="mb-3 text-[10px] uppercase tracking-[0.18em] md:text-xs rtl:text-right"
+                className="mb-3 text-[10px] uppercase tracking-[0.18em] md:text-xs text-center md:text-start"
                 style={{ color: activeStage.muted }}
               >
                 {String(activeIndex + 1).padStart(2, "0")} /{" "}
                 {String(stages.length).padStart(2, "0")}
               </p>
               <h2
-                className="max-w-full break-words text-[clamp(1.75rem,7vw,2.25rem)] leading-[1.15] md:max-w-[9.5ch] md:text-[clamp(2.6rem,5.2vw,6.25rem)]"
+                className="max-w-full text-center md:text-start break-words text-[clamp(1.75rem,7vw,2.25rem)] leading-[1.15] md:max-w-[9.5ch] md:text-[clamp(2.6rem,5.2vw,6.25rem)]"
                 style={{
                   fontFamily: "var(--font-heading)",
                   fontWeight: 500,
@@ -130,7 +130,7 @@ export function FeaturedProjects({
                 <ProjectPreview project={activeProject} variant={activeIndex} />
               </div>
               <p
-                className="mt-3 w-full max-w-[620px] text-xs leading-relaxed md:text-sm"
+                className="mt-3 w-full max-w-[620px] text-center md:text-start text-xs leading-relaxed md:text-sm"
                 style={{ color: activeStage.muted }}
               >
                 {activeProject.role}

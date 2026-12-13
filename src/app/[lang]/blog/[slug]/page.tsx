@@ -199,7 +199,7 @@ export default async function Page({
             </span>
             <h1
               id="article-title"
-              className="text-[2rem] leading-[1.12] sm:text-[2.2rem] text-[#FBF6EF] md:text-[3.1rem]"
+              className="text-center md:text-start text-[2rem] leading-[1.12] sm:text-[2.2rem] text-[#FBF6EF] md:text-[3.1rem]"
               style={{ fontWeight: 600, lineHeight: "var(--heading-line-height, 1.12)", letterSpacing: "var(--heading-letter-spacing, -0.025em)" }}
             >
               {post.title}
