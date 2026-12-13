@@ -113,11 +113,12 @@ export function FeaturedProjects({
                 {String(stages.length).padStart(2, "0")}
               </p>
               <h2
-                className="max-w-full break-words text-[clamp(2.6rem,5.2vw,6.25rem)] leading-[0.9] md:max-w-[9.5ch]"
+                className="max-w-full break-words text-[clamp(1.75rem,7vw,2.25rem)] leading-[1.15] md:max-w-[9.5ch] md:text-[clamp(2.6rem,5.2vw,6.25rem)]"
                 style={{
                   fontFamily: "var(--font-heading)",
                   fontWeight: 500,
-                  letterSpacing: "-0.055em",
+                  lineHeight: "var(--heading-line-height, 1.15)",
+                  letterSpacing: "var(--heading-letter-spacing, -0.055em)",
                 }}
               >
                 {activeProject.title}

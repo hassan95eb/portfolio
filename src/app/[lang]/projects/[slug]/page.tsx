@@ -173,8 +173,8 @@ export default async function Page({
               )}
             </div>
             <h1
-              className="text-[2.4rem] leading-[1.1] text-[#FBF6EF] md:text-[3.4rem]"
-              style={{ fontWeight: 600, letterSpacing: "-0.025em" }}
+              className="text-[2rem] leading-[1.1] sm:text-[2.4rem] text-[#FBF6EF] md:text-[3.4rem]"
+              style={{ fontWeight: 600, lineHeight: "var(--heading-line-height, 1.1)", letterSpacing: "var(--heading-letter-spacing, -0.025em)" }}
             >
               {project.title}
             </h1>

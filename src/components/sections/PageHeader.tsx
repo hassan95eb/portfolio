@@ -80,8 +80,8 @@ export function PageHeader({
         <div className="flex max-w-2xl flex-col gap-5">
           <Eyebrow>{eyebrow}</Eyebrow>
           <h1
-            className="text-[2.4rem] leading-[1.1] text-text-main md:text-[3.4rem]"
-            style={{ fontWeight: 600, letterSpacing: "-0.025em" }}
+            className="text-[2rem] leading-[1.1] sm:text-[2.4rem] text-text-main md:text-[3.4rem]"
+            style={{ fontWeight: 600, lineHeight: "var(--heading-line-height, 1.1)", letterSpacing: "var(--heading-letter-spacing, -0.025em)" }}
           >
             {typewriter ? <TypewriterText text={title} delay={120} speed={32} /> : title}
           </h1>

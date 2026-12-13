@@ -148,11 +148,12 @@ export function WhoIAm({
             <Reveal>
               <Eyebrow>{copy.eyebrow}</Eyebrow>
               <h2
-                className="mt-6 max-w-lg text-[2.45rem] leading-[1.1] text-text-main md:text-[3.35rem]"
+                className="mt-6 max-w-lg text-[2rem] leading-[1.1] text-text-main sm:text-[2.45rem] md:text-[3.35rem]"
                 style={{
                   fontFamily: "var(--font-heading)",
                   fontWeight: 600,
-                  letterSpacing: "-0.02em",
+                  lineHeight: "var(--heading-line-height, 1.1)",
+                  letterSpacing: "var(--heading-letter-spacing, -0.02em)",
                 }}
               >
                 {copy.titleA}

@@ -88,6 +88,8 @@
    and keeps the exact same size/weight hierarchy. Latin fallbacks stay
    in place so embedded technical terms (React, TypeScript…) render clean. */
 [dir="rtl"] {
+  --heading-line-height: 1.5;
+  --heading-letter-spacing: 0em;
   --font-heading: var(--font-vazirmatn), var(--font-space-grotesk), system-ui, sans-serif;
   --font-body: var(--font-vazirmatn), var(--font-manrope), system-ui, sans-serif;
 }

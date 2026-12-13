@@ -99,7 +99,7 @@ export function ProjectCard({
             style={{
               fontFamily: "var(--font-heading)",
               fontWeight: 600,
-              letterSpacing: "-0.01em",
+              letterSpacing: "var(--heading-letter-spacing, -0.01em)",
             }}
           >
             <Link
